@@ -1,0 +1,149 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+.head{
+    /* border-bottom: 3px,solid,black; */
+  background: linear-gradient(to right,#6bdfdb, #eeddf3, #11d3f3);
+}
+#nav{
+   margin-left: 10%; 
+   margin-top: 1%;
+   color: white;
+   
+}
+.nav-link active{
+    
+  
+     color: white;!important
+}
+.search{
+margin-right: 10%; 
+   margin-top: 1%;
+}
+
+
+#hero{
+    height: 90vh;
+    width: 100%;
+      background: linear-gradient(to right,#6bdfdb, #eeddf3, #11d3f3);
+   
+    
+}
+#head2{
+    margin-top: 100px;
+    color: white;
+}
+#service{
+  width: 100%;
+  color:#6bdfdb;
+  height: 60vh;
+    margin-top: 10%;
+    display:flex;
+    flex-direction: column;
+     
+}
+
+#about{
+           margin-top: 30vh;
+}
+#aboutdata{
+    margin-top:2em ;
+}
+.extra{
+     background: linear-gradient(to right,#b6edc8, #f8dadc, #caf2ef);
+    width: 100%;
+    height: 90vh;
+
+}
+
+ .client{
+width: 100%;
+  height: 80vh;
+  color:#bda734;
+  background: linear-gradient(to right,#6bdfdb, #eeddf3, #11d3f3);
+
+ }
+ #client1{
+  background-color: #eeddf3;
+  color:#6bdfdb;
+ }
+
+
+
+#card2{
+  
+  margin-top: 10%;
+  padding-top: 5%;
+  font-family: sans-serif !important;
+  
+}
+
+.blogs{
+  margin-top: 10%;
+  width: 100%;
+  height: 70vh;
+
+}
+#blog1{
+  margin-top: 8%;
+}
+#blog2{
+
+  border-radius: 30px;
+  background: linear-gradient(to top,#71c3f7, #f6f6f6);
+  color: #2a454b;
+  height: 27rem;
+  width: auto;
+}
+#blog3{
+  margin-top: 5%;
+  background: linear-gradient(to top,#cad0ff, #e3e3e3);
+  color: #2a454b;
+  border-radius: 30px;
+}
+
+#links{
+  margin-top: 5%;
+  width: 100%;
+  padding-top: 4%;
+  height: 80vh;
+   background: linear-gradient(to right,#b6edc8, #f8dadc, #caf2ef);
+
+}
+
+footer{
+  background-color: #f6f6f6;
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+          padding: 10px;
+          
+    padding: 8px,0;
+    color: black;
+}
+
+
+#plan{
+  margin-top: 7%;
+}
+#cc1{
+  background: linear-gradient(to right,#99f2d1,  #fcdbca);
+color: #440f50;
+}
+#cc2{
+background: linear-gradient(to right,#f6f6f6, #f8dadc, #fcdbca);
+color: #0e1c26;
+}
+#cc3{
+  background: linear-gradient(to right,  #fcdbca,#99f2d1);
+color:#440f50;
+}
+a{
+  text-decoration: none;
+  color: black;
+}
